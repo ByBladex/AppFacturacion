@@ -1,0 +1,8 @@
+An error occurred: 'FacturacionApp' object has no attribute 'setup_config_empresa_tab'
+Traceback (most recent call last):
+  File "F:\Proyectos\facturacion_chatarreria\main.py", line 11, in main
+    app = FacturacionApp(root)
+  File "F:\Proyectos\facturacion_chatarreria\main.py", line 45, in __init__
+    self.setup_config_empresa_tab()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FacturacionApp' object has no attribute 'setup_config_empresa_tab'
